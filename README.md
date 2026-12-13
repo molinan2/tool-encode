@@ -34,6 +34,8 @@ is written to the MP3's `COMM` frame. The album TXT is embedded only as a
 `GEOB` file, avoiding a duplicate of its full text in `COMM`.
 Version 2 uses `metadata.artists`; existing version 1 sidecars use
 `metadata.authors`. Both are written to the MP3's Artist tag.
+The optional `metadata.publisher` and `metadata.developer` fields are written
+separately as ID3 `TPUB` and `TXXX:DEVELOPER`, respectively.
 Missing sidecars do not change the normal encode. Invalid metadata produces a
 warning after the batch; the MP3 is still encoded, with any usable metadata.
 The final warning gives the number of affected tracks. No report file is created.
