@@ -39,6 +39,8 @@ separately as ID3 `TPUB` and `TXXX:DEVELOPER`, respectively. Both fields accept
 a string or an array of names. Artist, publisher and developer lists are
 written with a comma and space between names, including semicolon-separated
 credits from older sidecars.
+The optional `metadata.system` and `metadata.dumper` fields are written as
+`TXXX:SYSTEM` and `TXXX:DUMPER`, respectively.
 Missing sidecars do not change the normal encode. Invalid metadata produces a
 warning after the batch; the MP3 is still encoded, with any usable metadata.
 The final warning gives the number of affected tracks. No report file is created.
